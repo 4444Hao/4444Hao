@@ -1,0 +1,83 @@
+             .:, . Xi2M.,, ;H,             .r52;     :, ,::.       . ,s2MSr          ..                       
+            .;, .,iXr#i ;, rH .               r5s, . ,i  ,;,       ,: ,rX5Gs         ....                     
+           ,;.  i:5rS2 ,i. sM ,:      ..       .rAi ,.r.  :;.       ;: .;;sHX         .:,                     
+          :;  .sri2AH: ii  s3  i,     .i.     .  .ss;,i:   :;       .r  .,,:5r         :;:.                   
+         :;,,,s3,r;X2. r;  i5  :r      ,A.    :r.  :s;i:   .;,       ii  .., si         .;i:.                 
+        ,i;X.ihA,i,iX  r:  :2.:.ri      X3     r3;  .;r:    .;       .33.  ,:.::.         .::::.              
+       .ri5; 2Gi;;.;r  r,  .5,:;.X:      hA.    XGA. ,X;     ,,    ;. X#Hir, ::::            .::.             
+       is5X.:MH:i,.;;. ri   3r X,;X,   , :2X:  . sSM:,XX.    ..    ;r :i3S3G3: ,::.      ..                   
+      :Ahir rGM:i :i;: :X . A3 ;A rX.  .; siAr   .rHSA:sX           A;.i XMh99A ,:;:.    ..                   
+     .XMr.s XSh;r s;ir, A,  iSi 5r ss. .ir s.XA,,irrMBA,M,          rh X,.XAMHG2  .::,... .                   
+     :M2 ,r A#hsr A::3s sX . Mh ;S: ss..:Xs:X:rA;.;siM&55X    ..   .iBsX3 AhrX;AX.   ..i. ;.                  
+     XH, ,r ASM2X 3r;AH ,H;:,;Hs.2H. rr ,i3s;i .r; :AX3#Gh.   ,,   ,XAriHs MGi, :i    ,X  r.                  
+    .Mr  .s X#H22 52sXH5 A#:s AM;,33. ;i ,rArsArs225hM2G&#i.. ;:   :r,;srSA,GSX;.,;   rs .,                   
+    ;h    s.i#HAh.AG;5rBh MGsr MA,r3s: ,, ,s5XA#SG@@@@9B@@A   r: .,;rs:2;5@siGSAi ;: .A: ..                   
+    sX    ;;.GMX3i;BsAhr9#S&GGr.3:.iAr:  ..:Xs2M,i#@@@@@@@3 ..A, :;i2sXXsrSM,X#93; i.:s.                      
+    si    .i hMXA5 39:3h;S@@@@&X.A, :s;:,,;;i53:,..M@@@@@9A,:;2. XrrA:ir5.:Ss 2B#2:; i;,                      
+    s;     :.r2X;HA 3S;M3.AB@@@@X.,   :,.,..:;..  .,AMHHh3r;;Xs :5si:,:Xs  ,X.,#&2;:,:                        
+    i;     ..:sr;GSs ASX52.:M&&#3:                ...... i:;i2, A5i .X3i; . .,,GA.;;.                         
+    ::       ir:2##9h;;5253: ;;. .                      .A.i2r Xh;.,2MHi.     .r .i.                          
+    .:       s.shsG9BM3AXX55X.                          2r.2s.rA,.5XrHGr  .  ..  .:                           
+     ..     :i;XX:s99SA5Ghiri.                        .23.ss:;:., XSs39s .;  ..                               
+           .ir:.XX:hBG#rAB5                           .A;::.. .i.  ASXS2 ,i ,.                                
+           is,  ,Xr;HGH9AA9r                          ,..    ,r,    353G :r,r                                 
+          rs.    ,X,iMAhSsABi            ..           .     :;.     s2r#X.Xi,                                 
+        .;;       :r  .,:X,G5;           .                ,i;       r2.XM:si                                  
+       ...         :i.  .r.,.ii.       ..  ..,,,.        rA:        i: ,XhMM;                                 
+                    .,  ;:    ,i:.     .i;.:::::,      ;3X.        :XX25HGMr,;                                
+                        .       ,::,.                :3Mr      :i2Hh3M55r ,r s.                   ..:,;;;.    
+                                  .::,.            :3#h,   ,rX5HH#MAX:.    ;.r:              .irs5223AH3Hr    
+                                     .,.::       ;39Hr  :XhSSMMHMM3;       . ;;              .;;s52hAhh2X:    
+                                        .;As, ,rh9BHXs23#9SShMHhhHr          :r                ,;srs;s:.      
+                                        :sH&SHS9#SSSSS#9SG#M3GMh5. .          r.              .,,             
+                                      rM9&B9#9&#HSMssSGSSSS3H3s:          ,sAr:,                              
+                                    ,h&&B99BB9H2r,   2SGG#253XXAhHMs    shGSMhr                               
+                                    ,SB999B#A;     . :SG#2A9GHB##Sh2XH3H#Hh33r;sr,                            
+                                     XBBBBB#,       :iMGHM9SH#h5Mhh##SH5; ,:;irris                            
+                                      H&999B2   .;i2#GMMGSGG#SMM3H322XA5hhM2AXr,.::                           
+                                      rBB999B5AhSS#HMhM#GSSGSHhXirAhHGGSH3s:,     i,                          
+                                      .M&9B9#GG3A;:.,:sAX52Asis5GGH3Xi,,          .r.                         
+                                       ;9BB#r        ,:;sAA22h3As:     ,:          ,;                         
+                                        3BGX    ;iX3h32hSGhAr:.         ,,          i:                        
+                                        :hX, .r5GhHHMMH3r,               ,,.        .,                        
+                                         r2irhGMMhMMG9M.                  .:.         .                       
+                                       . sBSHGMMMHMh3X.                    .:        .:                       
+                                        rGGHG99MGHX,                        ,,        ;,                      
+ ..                                   ,2#SS9#SSHh:                      .,  .;        ,;                      
+.;;.                                :2G9S#SH#GH3,                      .i,   ;.        ;.                     
+                                  ..A#G##HHSG##:                     .:i,    :,        ,:                     
+                                  ::MSGMGS#9##X                    :Ahs.     .:         i.                    
+                                  ;2GSGS9###G3.                  :AG3;        :,        :;                    
+                                  XGH#SGSGSHM;                .,:XXi.          ,         ;.                   
+                                 ;GS#SS##GhGX              .::::;.              ;.       .;                   
+                                .H#SHS#SH3S3             rA5s:.          :s5XsA2X;:.      i.                  
+                                2SHGSGMHHSM.           i3GSH.          ;AH#S3As;. ,.      ;,                  
+                               rGGG#ShMSBS,          ,2SSSGr         ;2hG#HA:       .     i.                  
+                              ,HS#SGMG#BS;        .;XhS##h.        iAhHMGM2,        .,   .r.                  
+                              59HHHGS#99r .   .iA3MS9#9BH;      :shHGGMHH3:          ,.  ,r.                  
+                             r9GGSHS#9BM   :s3S##S##99#5,    .;AhHHHM3GGhr           ,,  :r                   
+                            ,G#GSGG#9#S;.XhG99SG#9999Gi    :i3GMHSGG3HMs;            .:  ,i                   
+                            X#S9SG99#GM5SB#SGGS99####r   :s2hSS##35Xi:                ;, .i                   
+                           ,G#######GS99SSHMS999####H, :A33G9#3s:.                    ,; .i.                  
+                           s9#99##SS999#SMH#B9######r sMHSB9H;     ..                 .i. i.                  
+                           299##G#9999#MHS99#S##S#B5 :MG#Shr,;srA2AA;                  :: 3;                  
+                          .S9GHS#99S##SG999##9###9#; XSMArr2h9B#G5A:                   .i;&h                  
+                          r#MGS99S##S#999##9GS9##B2 ;hh23S9#99GM,,,                     ;G&S.                 
+                          2GMSB#HG##999#G##S#9#99#:.5MGB&9#99Sh;                        :SBBr                 
+                         ,HG#99GMH9##9S#9####99#B#.XHM9BB99##H;                        ..M&&h                 
+                         ;#9S9GhG9999S##S99S#99995rHG#BBB#SSMr                          ,#B99i           .;;  
+                        .GBHH#MS9BSG#######999B#hsMHSBHH&GSA                       .    5&B9&5            .   
+                        X&#####S#GG##S###9##99GSsAGGS&G:M##;                      :.   rBBB9&G                
+                       .SB###999#S###9SS99#99GGAsG#S#B&r,#A                     .i,   :#BB9BB#:               
+                       AB99B9#S##SS####99#9BBMi;MG##9B&h Xi                   .rs,    M&BBBB9Bi               
+                      .S99B99#S9#S#9S#9999#&h.sGH###BBB#, ;:..             .i2M2.  . sBBB9BB9BX               
+                      r99BB9#9B9999#B99B99B5.2GHS#GSBBB&3..:,.         .;A3H#2:   .r,X9BBBBB#9r               
+                      2&99B9#999999999B9B9s.hSGSGGSBBBBBBGHAXXirX22A233MGSSMi    .5r,sB9BBB#9#:               
+                      HB99B9#9999999999BM::MSGGHSS#9BBBBBB9#B9##9GS#B99SHhs     .AX, 2&BBB#99G:               
+                     sBBBBB99BBB9B999BB&;i9#HH5AH&Mh&B9B9#GG#G##GHhirsXs;,  .   i3;: 5&9B999SG:               
+                    ,SBBBBBBBBBBBBBB&&#A2BHs;, 3B#:3BB&&9#GS###SS#GA          .:Hh:, GB9B9#99S,               
+                    sBBBBBBBBBBBBBBBHAr2&M.   5&BMMBB&SHS9S99#S#SSG932XXr:X35X3S9r:.:9B9B999#G:               
+                    A&9BBBBBBBBBB9Gh3M9&S:  .A9B99&BBM,,:;iA5S9HH#B9B9Mh#9BGhG#95.: s&99B#9#SG:               
+                    h&9BBBBBBBB#SGS9&&B#A  ,2HBBBB9B9hH#GHHMG&&B&SMs:,XH9&hA3SS5 .: 3&999#SS#Sr               
+                   s9BBBBBBBBBB99BBBB9#h,.ihS#BBBBBBB&&&&&&&#M5Ar.  sG&@9A.:5H3i:;: GBS999##S9X               
+                 .,hB99999BBBBBBB9BB#SHsrAMS9BBBB99BB9SG#H2r:,:;;A5MB&9Hr :hM5H2r;::S9999SS#M#2               

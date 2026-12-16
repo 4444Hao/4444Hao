@@ -1,4 +1,13 @@
-<!-- ReachFor / ASCII Identity v1.0 -->
+<!-- ReachFor / Matrix Neofetch v2.0 -->
 <p align="center">
-  <img src="./assets/terminal.png" width="100%" alt="ReachFor (@4444Hao) | Green ASCII portrait | There are more paths than the ones we can see.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/terminal-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/terminal-light.svg">
+    <img src="./assets/terminal-dark.svg" width="100%" alt="ReachFor (@4444Hao) | Matrix ASCII identity and profile statistics">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/4444Hao/Obsidian-Launcher">Obsidian-Launcher</a> ·
+  <a href="https://github.com/4444Hao/dsh-codefall">dsh-codefall</a>
 </p>

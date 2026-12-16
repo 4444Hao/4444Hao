@@ -1,0 +1,17 @@
+{
+  "username": "4444Hao",
+  "display_name": "ReachFor",
+  "sections": [
+    {"title": "Identity", "rows": [["OS", "Windows / WSL"], ["Role", "Undergraduate"], ["Status", "Exploring"]]},
+    {"title": "Research", "rows": [["Research", "Molecular Dynamics"], ["Focus", "Evolutionary Optimization"], ["Interest", "Computational Science"]]},
+    {"title": "Environment", "rows": [["Workspace", "Obsidian"], ["AI.Workflow", "ChatGPT / Codex"], ["Tools", "Python / Git"]]},
+    {"title": "Projects", "rows": [["Project.01", "Obsidian-Launcher"], ["Project.02", "dsh-codefall"], ["Project.03", "Endless Terminal"]]}
+  ],
+  "stats": {"enabled": true, "fields": ["public_repos", "followers", "since", "contributions", "this_year"]},
+  "portrait": {"columns": 110, "crop": [0.28, 0, 1, 1], "ramp": " .,:;irsXA253hMHGS#9B&@"},
+  "theme": {
+    "dark": {"background": "#0D1117", "portrait": "#39FF14", "title": "#58FF68", "label": "#7EE787", "value": "#C9D1D9", "leader": "#245B35", "border": "#30363D"},
+    "light": {"background": "#F6F8FA", "portrait": "#167C32", "title": "#116329", "label": "#1A7F37", "value": "#24292F", "leader": "#B4CDBB", "border": "#D0D7DE"}
+  },
+  "footer": "There are more paths than the ones we can see."
+}
