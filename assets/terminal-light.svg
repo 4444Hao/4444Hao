@@ -138,16 +138,16 @@
 <text x="1146.400" y="499.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="21.600" lengthAdjust="spacingAndGlyphs" fill="#24292F" xml:space="preserve">25</text>
 <text x="478.000" y="521.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="97.200" lengthAdjust="spacingAndGlyphs" fill="#1A7F37" xml:space="preserve">Followers</text>
 <path d="M584.200 517.000 H1148.200" fill="none" stroke="#B4CDBB" stroke-dasharray="2 5"/>
-<text x="1157.200" y="521.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="10.800" lengthAdjust="spacingAndGlyphs" fill="#24292F" xml:space="preserve">2</text>
+<text x="1157.200" y="521.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="10.800" lengthAdjust="spacingAndGlyphs" fill="#24292F" xml:space="preserve">0</text>
 <text x="478.000" y="543.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="54.000" lengthAdjust="spacingAndGlyphs" fill="#1A7F37" xml:space="preserve">Since</text>
 <path d="M541.000 539.000 H1051.000" fill="none" stroke="#B4CDBB" stroke-dasharray="2 5"/>
 <text x="1060.000" y="543.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="108.000" lengthAdjust="spacingAndGlyphs" fill="#24292F" xml:space="preserve">2025-05-02</text>
 <text x="478.000" y="565.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="162.000" lengthAdjust="spacingAndGlyphs" fill="#1A7F37" xml:space="preserve">Contrib. total*</text>
-<path d="M649.000 561.000 H1137.400" fill="none" stroke="#B4CDBB" stroke-dasharray="2 5"/>
-<text x="1146.400" y="565.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="21.600" lengthAdjust="spacingAndGlyphs" fill="#24292F" xml:space="preserve">--</text>
-<text x="478.000" y="587.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="140.400" lengthAdjust="spacingAndGlyphs" fill="#1A7F37" xml:space="preserve">Contrib. YTD*</text>
-<path d="M627.400 583.000 H1137.400" fill="none" stroke="#B4CDBB" stroke-dasharray="2 5"/>
-<text x="1146.400" y="587.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="21.600" lengthAdjust="spacingAndGlyphs" fill="#24292F" xml:space="preserve">--</text>
+<path d="M649.000 561.000 H1148.200" fill="none" stroke="#B4CDBB" stroke-dasharray="2 5"/>
+<text x="1157.200" y="565.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="10.800" lengthAdjust="spacingAndGlyphs" fill="#24292F" xml:space="preserve">0</text>
+<text x="478.000" y="587.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="151.200" lengthAdjust="spacingAndGlyphs" fill="#1A7F37" xml:space="preserve">Contrib. 2026*</text>
+<path d="M638.200 583.000 H1148.200" fill="none" stroke="#B4CDBB" stroke-dasharray="2 5"/>
+<text x="1157.200" y="587.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="10.800" lengthAdjust="spacingAndGlyphs" fill="#24292F" xml:space="preserve">0</text>
 <text x="478.000" y="615.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="13.000" textLength="351.000" lengthAdjust="spacingAndGlyphs" fill="#1A7F37" xml:space="preserve">* API-visible contributions; -- = unavailable</text>
 <path d="M478.000 637.000 H1168.000" fill="none" stroke="#D0D7DE"/>
 <text x="478.000" y="663.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="16.000" textLength="441.600" lengthAdjust="spacingAndGlyphs" fill="#24292F" xml:space="preserve">There are more paths than the ones we can see.</text>
