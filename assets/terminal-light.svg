@@ -144,10 +144,10 @@
 <text x="1060.000" y="543.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="108.000" lengthAdjust="spacingAndGlyphs" fill="#24292F" xml:space="preserve">2025-05-02</text>
 <text x="478.000" y="565.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="162.000" lengthAdjust="spacingAndGlyphs" fill="#1A7F37" xml:space="preserve">Contrib. total*</text>
 <path d="M649.000 561.000 H1126.600" fill="none" stroke="#B4CDBB" stroke-dasharray="2 5"/>
-<text x="1135.600" y="565.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="32.400" lengthAdjust="spacingAndGlyphs" fill="#24292F" xml:space="preserve">220</text>
+<text x="1135.600" y="565.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="32.400" lengthAdjust="spacingAndGlyphs" fill="#24292F" xml:space="preserve">224</text>
 <text x="478.000" y="587.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="151.200" lengthAdjust="spacingAndGlyphs" fill="#1A7F37" xml:space="preserve">Contrib. 2026*</text>
 <path d="M638.200 583.000 H1126.600" fill="none" stroke="#B4CDBB" stroke-dasharray="2 5"/>
-<text x="1135.600" y="587.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="32.400" lengthAdjust="spacingAndGlyphs" fill="#24292F" xml:space="preserve">219</text>
+<text x="1135.600" y="587.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="18.000" textLength="32.400" lengthAdjust="spacingAndGlyphs" fill="#24292F" xml:space="preserve">223</text>
 <text x="478.000" y="615.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="13.000" textLength="351.000" lengthAdjust="spacingAndGlyphs" fill="#1A7F37" xml:space="preserve">* API-visible contributions; -- = unavailable</text>
 <path d="M478.000 637.000 H1168.000" fill="none" stroke="#D0D7DE"/>
 <text x="478.000" y="663.000" font-family="DejaVu Sans Mono, Consolas, Liberation Mono, monospace" font-size="16.000" textLength="441.600" lengthAdjust="spacingAndGlyphs" fill="#24292F" xml:space="preserve">There are more paths than the ones we can see.</text>
